@@ -26,7 +26,8 @@ privacidad para entidades, con arquitectura de **microservicios (Spring Boot, he
 | ms_admin | 8089 | Configuración global del sistema |
 
 **Frontend — 6 microfrontends:** `mf_shell` (host) + `mf_auth`, `mf_org`, `mf_assessment`,
-`mf_evidence`, `mf_reports` (remotes vía module federation).
+`mf_evidence`, `mf_reports`. La composición actual es por **iframes embebidos + `postMessage`** (puente
+`shell-iframe-bridge`), no Module Federation (queda como evolución futura).
 
 ---
 
