@@ -19,7 +19,8 @@
 - [Referencia de API](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/08-Referencia-API.md)
 - [Manual de API keys y secretos](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Manual-API-Keys-y-Secretos.md)
 - [Modelo de datos (MER)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Modelo-Datos-MER.md)
-- [MER · SVG vectorial](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.svg)
+- [MER · alta calidad (SVG)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI-dbdocs.svg) · [PDF](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI-dbdocs.pdf)
+- [MER · SVG (dbml-renderer)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.svg)
 
 **Legal**
 - [Política de privacidad](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/legal/POLITICA-PRIVACIDAD-MSPI.md)
