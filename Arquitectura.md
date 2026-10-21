@@ -43,7 +43,7 @@ de su esquema en la base de datos.
 ## Documentos fuente
 - 📐 [Arquitectura general del sistema](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/01-Arquitectura-General-del-Sistema.md) — incluye diagramas C4 detallados.
 - 🧩 [Modelo de dominio](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/02-Modelo-de-Dominio.md)
-- 🗄️ [MER (PDF)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.pdf) · [MER (SQL)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.sql)
+- 🗄️ [Modelo de datos (MER)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Modelo-Datos-MER.md) — diagrama SVG vectorial + `erDiagram` por esquema. Fuentes: [SVG](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.svg) · [SQL](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.sql) · [DBML](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.dbml) · [dbdocs](https://dbdocs.io/jdtovar-2021a/MER-MSPI)
 - 🧱 [Decisiones técnicas](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/04-Decisiones-Tecnicas-Complementarias.md)
 
 Ver también: [Backend](Backend) · [Frontend](Frontend) · [Seguridad](Seguridad)
