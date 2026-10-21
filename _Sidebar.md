@@ -4,8 +4,11 @@
 - [🏛️ Arquitectura](Arquitectura)
 - [⚙️ Backend](Backend)
 - [🖥️ Frontend](Frontend)
+- [✨ Funcionalidades](Funcionalidades)
+- [🔁 Flujos](Flujos)
 - [🚀 Operación y despliegue](Operacion-y-Despliegue)
 - [🔐 Seguridad](Seguridad)
+- [🔑 Configuración y secretos](Configuracion-y-Secretos)
 - [📖 Glosario](Glosario)
 
 **Documentación general**
@@ -14,6 +17,7 @@
 - [Modelo de dominio](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/02-Modelo-de-Dominio.md)
 - [Manual de usuario](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/07-Manual-Usuario.md)
 - [Referencia de API](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/08-Referencia-API.md)
+- [Manual de API keys y secretos](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Manual-API-Keys-y-Secretos.md)
 - [MER (PDF)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.pdf)
 
 **Legal**

@@ -17,8 +17,11 @@ frontend de **microfrontends (Angular 19)**.
 | 🏛️ **[Arquitectura](Arquitectura)** | Visión general, C4, modelo de dominio, MER, composición del frontend |
 | ⚙️ **[Backend](Backend)** | Los 8 microservicios: responsabilidad, puerto, esquema y su documentación SDLC |
 | 🖥️ **[Frontend](Frontend)** | Los 6 microfrontends y cómo se componen en el shell |
+| ✨ **[Funcionalidades](Funcionalidades)** | Capacidades clave: evaluaciones, solicitudes/radicados, auditoría, reportes |
+| 🔁 **[Flujos](Flujos)** | Diagramas de secuencia de los procesos principales |
 | 🚀 **[Operación y despliegue](Operacion-y-Despliegue)** | Cómo levantar el stack (Docker), entornos y variables |
 | 🔐 **[Seguridad](Seguridad)** | Postura de seguridad, hardening y privacidad |
+| 🔑 **[Configuración y secretos](Configuracion-y-Secretos)** | Claves necesarias y manual para crearlas |
 | 📖 **[Glosario](Glosario)** | Términos del dominio MSPI |
 
 ---
