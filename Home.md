@@ -1,55 +1,63 @@
 # MSPI · AUDITCYBER — Wiki del proyecto
 
-Plataforma **MSPI** (Modelo de Seguridad y Privacidad de la Información): evaluaciones de seguridad y
-privacidad para entidades, con arquitectura de **microservicios (Spring Boot, hexagonal)** y
-**microfrontends (Angular 19, module federation)**.
+Plataforma **MSPI** (Modelo de Seguridad y Privacidad de la Información): automatiza el instrumento de línea
+base de seguridad de MinTIC con un backend de **microservicios (Spring Boot, arquitectura hexagonal)** y un
+frontend de **microfrontends (Angular 19)**.
 
-> La documentación detallada vive en el repositorio
-> [`MSPI_NVA_CO_DOCS`](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS). Esta wiki es el **índice navegable**;
-> usa el menú lateral para moverte.
-
----
-
-## 🗺️ Mapa del sistema
-
-**Backend — 8 microservicios** (una base de datos PostgreSQL `MSPI`, un esquema por dominio):
-
-| Microservicio | Puerto | Dominio |
-|---|---|---|
-| ms_iam | 8082 | Identidad, autenticación (Keycloak + TOTP), usuarios, roles, notificaciones |
-| ms_org | 8083 | Organizaciones / entidades |
-| ms_assessment | 8084 | Evaluaciones, controles, PHVA, solicitudes (eliminación/ampliación) |
-| ms_catalog | 8085 | Escalas, banco de preguntas, catálogos |
-| ms_evidence | 8086 | Evidencias y archivos (almacenamiento) |
-| ms_reporting | 8087 | Reportes e instrumentos (Excel/PDF) |
-| ms_audit | 8088 | Auditoría y trazabilidad central |
-| ms_admin | 8089 | Configuración global del sistema |
-
-**Frontend — 6 microfrontends:** `mf_shell` (host) + `mf_auth`, `mf_org`, `mf_assessment`,
-`mf_evidence`, `mf_reports`. La composición actual es por **iframes embebidos + `postMessage`** (puente
-`shell-iframe-bridge`), no Module Federation (queda como evolución futura).
+> Esta wiki es el **punto de entrada navegable**. El contenido detallado vive en el repositorio
+> [`MSPI_NVA_CO_DOCS`](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS); aquí lo organizamos por secciones.
+> Usa el **menú lateral** para moverte.
 
 ---
 
-## 🚀 Accesos rápidos
+## Secciones
 
-- 📐 [Arquitectura general del sistema](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/01-Arquitectura-General-del-Sistema.md)
-- 🧩 [Modelo de dominio](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/02-Modelo-de-Dominio.md)
-- 🗄️ [Modelo entidad-relación (MER)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.pdf)
-- 🚢 [Manual de despliegue](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/05-Manual-Despliegue.md)
-- 📖 [Manual de usuario](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/07-Manual-Usuario.md)
-- 🔌 [Referencia de API](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/08-Referencia-API.md)
-- 🔒 [Política de privacidad](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/legal/POLITICA-PRIVACIDAD-MSPI.md)
+| Sección | Qué encontrarás |
+|---|---|
+| 🏛️ **[Arquitectura](Arquitectura)** | Visión general, C4, modelo de dominio, MER, composición del frontend |
+| ⚙️ **[Backend](Backend)** | Los 8 microservicios: responsabilidad, puerto, esquema y su documentación SDLC |
+| 🖥️ **[Frontend](Frontend)** | Los 6 microfrontends y cómo se componen en el shell |
+| 🚀 **[Operación y despliegue](Operacion-y-Despliegue)** | Cómo levantar el stack (Docker), entornos y variables |
+| 🔐 **[Seguridad](Seguridad)** | Postura de seguridad, hardening y privacidad |
+| 📖 **[Glosario](Glosario)** | Términos del dominio MSPI |
 
 ---
 
-## 📚 Cómo está organizada la documentación
+## Mapa del sistema en una vista
 
-- **General** — visión, arquitectura, modelo de dominio, MER, despliegue, pruebas, manual de usuario, API.
-- **Backend** — por cada microservicio, su ciclo de vida: Planificación · Análisis · Diseño · Desarrollo ·
-  Pruebas · Implementación/Despliegue · Mantenimiento.
-- **Frontend** — mismo ciclo por cada microfrontend.
-- **Investigación** — documento de investigación del proyecto de grado.
-- **Legal** — política de privacidad y tratamiento de datos.
+```mermaid
+flowchart TB
+    subgraph FE["Frontend — Angular 19 (iframes + postMessage)"]
+      Shell["mf_shell :4200 (host)"]
+      MFs["mf_auth · mf_org · mf_assessment · mf_evidence · mf_reports"]
+    end
+    subgraph BE["Backend — 8 microservicios (Spring Boot, hexagonal)"]
+      IAM["ms_iam :8082"]
+      ORG["ms_org :8083"]
+      ASS["ms_assessment :8084"]
+      CAT["ms_catalog :8085"]
+      EVI["ms_evidence :8086"]
+      REP["ms_reporting :8087"]
+      AUD["ms_audit :8088"]
+      ADM["ms_admin :8089"]
+    end
+    KC["Keycloak (IdP)"]
+    DB[("PostgreSQL · 8 esquemas")]
 
-Usa el **menú lateral** (derecha) para navegar cada sección.
+    Shell --- MFs
+    FE -->|REST + JWT| BE
+    FE -->|login| KC
+    BE --- DB
+    BE -.->|/internal + API-key| AUD
+```
+
+**Contexto:** el navegador carga el *shell*, que embebe a los demás microfrontends por iframe y les comparte
+la sesión vía `postMessage`. Todas las llamadas de negocio van por REST con token JWT (emitido por Keycloak)
+a los 8 microservicios; entre microservicios se usan rutas `/internal` protegidas por una clave compartida.
+Una sola base PostgreSQL se particiona en 8 esquemas, uno por dominio.
+
+---
+
+Repositorios del proyecto: [DOCS](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS) ·
+[Backend](https://github.com/jdtovar07/MSPI_NVA_CO_MR_BACK) ·
+[Frontend](https://github.com/jdtovar07/MSPI_NVA_CO_MR_FRONT)
