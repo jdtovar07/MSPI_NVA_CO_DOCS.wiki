@@ -48,14 +48,14 @@ infraestructura.
 
 ## Referencia de API
 
-Los 8 microservicios exponen **156 endpoints** (14 internos). Cada `08-Referencia-API.md` se genera desde el código
+Los 8 microservicios exponen **158 endpoints** (14 internos). Cada `08-Referencia-API.md` se genera desde el código
 y lista método, ruta, acceso, parámetros, cuerpo, código HTTP y caso de uso. La
 [referencia consolidada](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/08-Referencia-API.md) incluye el grafo de llamadas entre
-servicios y el contraste con las 148 llamadas del frontend (0 rotas).
+servicios y el contraste con las 151 llamadas del frontend (0 rotas).
 
 ## Pruebas automatizadas
 
-83 clases y 354 casos de prueba en el backend; el inventario por microservicio está en cada `05-Pruebas.md` y las
+89 clases y 377 casos de prueba en el backend; el inventario por microservicio está en cada `05-Pruebas.md` y las
 brechas priorizadas en la [matriz de trazabilidad](Trazabilidad).
 
 Ver también: [Arquitectura](Arquitectura) · [Frontend](Frontend) · [Trazabilidad](Trazabilidad)

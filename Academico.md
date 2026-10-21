@@ -15,7 +15,7 @@ Vargas Narvaez.
 
 ## Estado de la propuesta
 
-- Actualizada con el estado real del sistema: 8 microservicios activos, 156 servicios REST, 73 tablas, NIST CSF 2.0
+- Actualizada con el estado real del sistema: 8 microservicios activos, 158 servicios REST, 74 tablas, NIST CSF 2.0
   y soporte de ISO/IEC 27001:2013 y 2022.
 - Aplicadas las indicaciones del Coordinador Editorial (sin texto guía de la plantilla, sin dedicatoria ni
   agradecimientos en la propuesta, página de cita diligenciada, título de tabla en formato APA).

@@ -19,7 +19,7 @@
 - [Arquitectura general](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/01-Arquitectura-General-del-Sistema.md)
 - [Modelo de dominio](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/02-Modelo-de-Dominio.md)
 - [Manual de usuario](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/07-Manual-Usuario.md)
-- [Referencia de API (156 endpoints)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/08-Referencia-API.md)
+- [Referencia de API (158 endpoints)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/08-Referencia-API.md)
 - [Guía de pruebas funcionales](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/06-Guia-Pruebas-Funcionales.md)
 - [Decisiones de arquitectura (ADR)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/04-Decisiones-Tecnicas-Complementarias.md)
 - [Manual de API keys y secretos](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Manual-API-Keys-y-Secretos.md)

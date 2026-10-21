@@ -33,17 +33,17 @@ atiende, un caso de uso con la regla de negocio, tablas donde persiste y una pru
 
 | Indicador | Valor |
 |---|---|
-| Endpoints de backend | 156 (14 internos) |
-| Rutas de frontend | 59 |
-| Llamadas HTTP del frontend verificadas contra el backend | 148, 0 rotas |
-| Tablas del modelo | 73 en 8 esquemas |
-| Pruebas automatizadas de backend | 83 clases · 354 casos |
+| Endpoints de backend | 158 (14 internos) |
+| Rutas de frontend | 61 |
+| Llamadas HTTP del frontend verificadas contra el backend | 151, 0 rotas |
+| Tablas del modelo | 74 en 8 esquemas |
+| Pruebas automatizadas de backend | 89 clases · 377 casos |
 | Casos de prueba funcionales | 33 (CP-01…CP-33) |
 
 ## Brechas de cobertura automatizada
 
 Solicitudes de eliminación, ampliación y recuperación; reenvío de contraseña con reinicio de 2FA; carga de
-evidencias; eliminación de catálogo; notificaciones; y 5 de los 6 microfrontends. Hoy se verifican con la
+evidencias; eliminación de catálogo; y 5 de los 6 microfrontends. Hoy se verifican con la
 [guía de pruebas funcionales](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/06-Guia-Pruebas-Funcionales.md).
 
 Ver también: [Backend](Backend) · [Frontend](Frontend) · [Académico](Academico)

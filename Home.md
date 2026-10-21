@@ -65,10 +65,10 @@ Una sola base PostgreSQL se particiona en 8 esquemas, uno por dominio.
 | En cifras | |
 |---|---|
 | Microservicios / microfrontends | 8 / 6 |
-| Endpoints REST | 156 |
-| Rutas de interfaz | 59 |
-| Tablas del modelo | 73 (684 columnas, 135 llaves foráneas) |
-| Pruebas de backend | 83 clases · 354 casos |
+| Endpoints REST | 158 |
+| Rutas de interfaz | 61 |
+| Tablas del modelo | 73 (691 columnas, 136 llaves foráneas) |
+| Pruebas de backend | 89 clases · 377 casos |
 | Casos de prueba funcionales | 33 |
 
 ---

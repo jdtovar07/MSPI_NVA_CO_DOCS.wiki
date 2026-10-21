@@ -40,7 +40,7 @@ desarrolle y despliegue por separado manteniendo una sesión única.
 ## Rutas, permisos y endpoints
 
 Cada `08-Mapa-Rutas-y-Endpoints.md` lista las rutas del microfrontend con su permiso, la matriz rol × permiso y los
-endpoints de backend que consume. En total son **59 rutas** y **148 llamadas HTTP**, todas contra endpoints
+endpoints de backend que consume. En total son **61 rutas** y **151 llamadas HTTP**, todas contra endpoints
 existentes. Las rutas se protegen con `authGuard` y `roleGuard`; la autorización real la valida el backend.
 
 | Rol | Permisos en la interfaz |

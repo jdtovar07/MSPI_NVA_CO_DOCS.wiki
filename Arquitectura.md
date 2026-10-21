@@ -43,7 +43,7 @@ de su esquema en la base de datos.
 ## Documentos fuente
 - 📐 [Arquitectura general del sistema](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/01-Arquitectura-General-del-Sistema.md) — incluye diagramas C4 detallados.
 - 🧩 [Modelo de dominio](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/02-Modelo-de-Dominio.md)
-- 🗄️ [Modelo de datos (MER)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Modelo-Datos-MER.md) — diagrama SVG vectorial + `erDiagram` por esquema con las **73 tablas, 684 columnas y 135 llaves foráneas**, el propósito de cada tabla y las dependencias entre esquemas.
+- 🗄️ [Modelo de datos (MER)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/Modelo-Datos-MER.md) — diagrama SVG vectorial + `erDiagram` por esquema con las **74 tablas, 691 columnas y 136 llaves foráneas**, el propósito de cada tabla y las dependencias entre esquemas.
   - Alta calidad (dbdocs.io): [SVG](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI-dbdocs.svg) · [PDF](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI-dbdocs.pdf)
   - Fuentes: [SVG](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.svg) · [SQL](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.sql) · [DBML](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/MER-MSPI.dbml) · [dbdocs](https://dbdocs.io/jdtovar-2021a/MER-MSPI)
 - 🧱 [Decisiones técnicas y registro ADR (14 decisiones)](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/04-Decisiones-Tecnicas-Complementarias.md)
