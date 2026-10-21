@@ -41,9 +41,11 @@ flowchart TB
 según la política, se apoya en encargados con contrato y aplica las políticas de seguridad y retención. Los
 titulares ejercen sus derechos ante el responsable y, si no obtienen respuesta, ante la SIC.
 
-## Pendientes que dependen de los autores
+## Decisiones y pendientes
 
-- Confirmar con CORHUILA su reglamento de propiedad intelectual y elegir la licencia del software.
+- **Licencia definida:** todos los derechos reservados; titulares CORHUILA, Bairon Alexander Suarez Camacho, Juan
+  Diego Tovar Rodriguez y Luis Ángel Vargas Narvaez. Falta aplicar el reglamento de propiedad intelectual de CORHUILA
+  y, si se desea, registrar el software ante la Dirección Nacional de Derecho de Autor.
 - Agregar en la aplicación la casilla de aceptación de la autorización con registro de fecha y versión antes de
   operar con datos reales.
 
