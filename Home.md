@@ -22,6 +22,9 @@ frontend de **microfrontends (Angular 19)**.
 | 🚀 **[Operación y despliegue](Operacion-y-Despliegue)** | Cómo levantar el stack (Docker), entornos y variables |
 | 🔐 **[Seguridad](Seguridad)** | Postura de seguridad, hardening y privacidad |
 | 🔑 **[Configuración y secretos](Configuracion-y-Secretos)** | Claves necesarias y manual para crearlas |
+| 🔗 **[Trazabilidad](Trazabilidad)** | Cada objetivo → pantallas → endpoints → tablas → pruebas |
+| ⚖️ **[Legal](Legal)** | Privacidad, términos, autorización, seguridad, retención, propiedad intelectual y licencias |
+| 🎓 **[Académico](Academico)** | Propuesta de grado, cartas de aval y revisión |
 | 📖 **[Glosario](Glosario)** | Términos del dominio MSPI |
 
 ---
@@ -58,6 +61,15 @@ flowchart TB
 la sesión vía `postMessage`. Todas las llamadas de negocio van por REST con token JWT (emitido por Keycloak)
 a los 8 microservicios; entre microservicios se usan rutas `/internal` protegidas por una clave compartida.
 Una sola base PostgreSQL se particiona en 8 esquemas, uno por dominio.
+
+| En cifras | |
+|---|---|
+| Microservicios / microfrontends | 8 / 6 |
+| Endpoints REST | 156 |
+| Rutas de interfaz | 59 |
+| Tablas del modelo | 73 (684 columnas, 135 llaves foráneas) |
+| Pruebas de backend | 83 clases · 354 casos |
+| Casos de prueba funcionales | 33 |
 
 ---
 

@@ -3,14 +3,14 @@
 6 aplicaciones Angular 19 (standalone + signals) compuestas por un *shell* host. La composición real es por
 **iframes embebidos + `postMessage`** (no Module Federation).
 
-| Microfrontend | Puerto | Responsabilidad | Documentación |
-|---|---|---|---|
-| **mf_shell** | 4200 | Host: dashboard, menú, auditoría, montaje de iframes y sesión compartida | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_shell) |
-| **mf_auth** | 4201 | Login, 2FA (TOTP), gestión de usuarios | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_auth) |
-| **mf_org** | 4202 | Organizaciones | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_org) |
-| **mf_assessment** | 4203 | Evaluación, controles, PHVA, madurez, solicitudes | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_assessment) |
-| **mf_evidence** | 4204 | Contexto y levantamiento de evidencias | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_evidence) |
-| **mf_reports** | 4205 | Generación y descarga de reportes | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_reports) |
+| Microfrontend | Puerto | Responsabilidad | Rutas | Documentación |
+|---|---|---|---|---|
+| **mf_shell** | 4200 | Host: dashboard, menú, auditoría, montaje de iframes y sesión compartida | 17 | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_shell) · [Rutas y endpoints](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-Frontend/mf_shell/08-Mapa-Rutas-y-Endpoints.md) |
+| **mf_auth** | 4201 | Login, 2FA (TOTP), gestión de usuarios | 8 | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_auth) · [Rutas y endpoints](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-Frontend/mf_auth/08-Mapa-Rutas-y-Endpoints.md) |
+| **mf_org** | 4202 | Organizaciones | 4 | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_org) · [Rutas y endpoints](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-Frontend/mf_org/08-Mapa-Rutas-y-Endpoints.md) |
+| **mf_assessment** | 4203 | Evaluación, controles, PHVA, madurez, solicitudes | 24 | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_assessment) · [Rutas y endpoints](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-Frontend/mf_assessment/08-Mapa-Rutas-y-Endpoints.md) |
+| **mf_evidence** | 4204 | Contexto y levantamiento de evidencias | 3 | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_evidence) · [Rutas y endpoints](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-Frontend/mf_evidence/08-Mapa-Rutas-y-Endpoints.md) |
+| **mf_reports** | 4205 | Generación y descarga de reportes | 3 | [SDLC](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/tree/main/Documentacion-Frontend/mf_reports) · [Rutas y endpoints](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-Frontend/mf_reports/08-Mapa-Rutas-y-Endpoints.md) |
 
 ## Composición por iframes + postMessage
 
@@ -37,4 +37,19 @@ desarrolle y despliegue por separado manteniendo una sesión única.
 > Cada carpeta `Documentacion-Frontend/<mf>/03-Diseno.md` contiene los diagramas de estructura, rutas y
 > secuencia específicos del microfrontend.
 
-Ver también: [Arquitectura](Arquitectura) · [Backend](Backend)
+## Rutas, permisos y endpoints
+
+Cada `08-Mapa-Rutas-y-Endpoints.md` lista las rutas del microfrontend con su permiso, la matriz rol × permiso y los
+endpoints de backend que consume. En total son **59 rutas** y **148 llamadas HTTP**, todas contra endpoints
+existentes. Las rutas se protegen con `authGuard` y `roleGuard`; la autorización real la valida el backend.
+
+| Rol | Permisos en la interfaz |
+|---|---|
+| AdminSistema | Todos (usuarios, organizaciones, plantillas, evaluaciones, revisión, reportes, auditoría, parámetros) |
+| AdminInstrumento | Plantillas, ver evaluaciones, reportes |
+| Evaluador | Editar y ver evaluaciones, reportes |
+| Revisor | Revisar y ver evaluaciones, reportes |
+| EvaluadorRevisor | Editar, revisar y ver evaluaciones, reportes |
+| Lector | Ver evaluaciones, reportes, «Mi organización» |
+
+Ver también: [Arquitectura](Arquitectura) · [Backend](Backend) · [Trazabilidad](Trazabilidad)
