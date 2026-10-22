@@ -27,6 +27,20 @@ frontend se sirve como estáticos tras nginx; los microservicios exponen sus pue
 identidad y PostgreSQL almacena los 8 esquemas. **Importante:** tras cambiar código de un microfrontend hay
 que **reconstruir su imagen** (`docker compose ... up -d --build mf-<nombre>`), no basta con recompilar.
 
+## Cambios de esquema en una base existente
+
+Cada cambio de base de datos llega como un `patch-*.sql` idempotente. Al actualizar el código **sin** reiniciar el
+volumen de Postgres hay que aplicarlos, o los servicios responden 500 con `relation "…" does not exist`:
+
+```bash
+cd MSPI_NVA_CO_MR_BACK/docker-config/docker/postgres/scripts
+./apply-schema-patches.sh        # Windows: .\apply-schema-patches.ps1
+```
+
+Ejemplo real: tras agregar la aceptación de política y términos, el inicio de sesión falló hasta aplicar
+`patch-iam-user-consent.sql`. Detalle en el
+[manual de despliegue](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/05-Manual-Despliegue.md).
+
 ## Documentos fuente
 - 🚢 [Manual de despliegue](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/05-Manual-Despliegue.md)
 - ✅ [Guía de pruebas funcionales](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/06-Guia-Pruebas-Funcionales.md)
