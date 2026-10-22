@@ -14,6 +14,10 @@
 - [🎓 Académico](Academico)
 - [📖 Glosario](Glosario)
 
+**Manuales**
+- [📘 Manual de usuario](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/07-Manual-Usuario.md)
+- [🛠️ Manual técnico](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/19-Manual-Tecnico.md)
+
 **Documentación general**
 - [Índice general](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/00-Indice-General.md)
 - [Arquitectura general](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/01-Arquitectura-General-del-Sistema.md)

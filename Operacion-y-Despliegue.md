@@ -41,6 +41,8 @@ Ejemplo real: tras agregar la aceptación de política y términos, el inicio de
 `patch-iam-user-consent.sql`. Detalle en el
 [manual de despliegue](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/05-Manual-Despliegue.md).
 
+> Guía completa de instalación, operación, respaldo y solución de problemas: [manual técnico](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/19-Manual-Tecnico.md).
+
 ## Documentos fuente
 - 🚢 [Manual de despliegue](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/05-Manual-Despliegue.md)
 - ✅ [Guía de pruebas funcionales](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/06-Guia-Pruebas-Funcionales.md)

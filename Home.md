@@ -22,6 +22,8 @@ frontend de **microfrontends (Angular 19)**.
 | 🚀 **[Operación y despliegue](Operacion-y-Despliegue)** | Cómo levantar el stack (Docker), entornos y variables |
 | 🔐 **[Seguridad](Seguridad)** | Postura de seguridad, hardening y privacidad |
 | 🔑 **[Configuración y secretos](Configuracion-y-Secretos)** | Claves necesarias y manual para crearlas |
+| 📘 **[Manual de usuario](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/07-Manual-Usuario.md)** | Acceso, roles y procedimientos paso a paso de cada módulo |
+| 🛠️ **[Manual técnico](https://github.com/jdtovar07/MSPI_NVA_CO_DOCS/blob/main/Documentacion-General/19-Manual-Tecnico.md)** | Instalación, configuración, operación, respaldo y solución de problemas |
 | 🔗 **[Trazabilidad](Trazabilidad)** | Cada objetivo → pantallas → endpoints → tablas → pruebas |
 | ⚖️ **[Legal](Legal)** | Privacidad, términos, autorización, seguridad, retención, propiedad intelectual y licencias |
 | 🎓 **[Académico](Academico)** | Propuesta de grado, cartas de aval y revisión |
