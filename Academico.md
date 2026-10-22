@@ -20,9 +20,9 @@ Vargas Narvaez.
 - Aplicadas las indicaciones del Coordinador Editorial (sin texto guía de la plantilla, sin dedicatoria ni
   agradecimientos en la propuesta, página de cita diligenciada, título de tabla en formato APA).
 - 15 referencias en APA 7.
-- **Pendiente de los autores (7 marcadores):** grupo y semillero de investigación, URL del repositorio
-  institucional, justificación cuantitativa, técnicas de recolección adicionales, fechas del cronograma y
-  conclusiones finales.
+- Sin marcadores pendientes: cronograma de 8 sprints en el semestre 2026-2, repositorio institucional
+  (dspace.corhuila.edu.co), justificación cuantitativa como trabajo futuro y conclusiones redactadas para revisión
+  de los autores.
 
 ## Orden de lectura recomendado para el jurado
 
